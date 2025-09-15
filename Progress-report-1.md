@@ -1,6 +1,6 @@
 # Tools 
 The tools we have researched are as follows: 
-Pytorch, FFMPEG, Audacity, Python,Google Forms, Monkeytype
+Pytorch, FFMPEG, Audacity, Python, Google Forms, Monkeytype
 
 Out of these tools, we have already implemented and used:
 * Pytorch (coding and running scripts)
