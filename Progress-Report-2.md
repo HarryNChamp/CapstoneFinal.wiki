@@ -1,1 +1,1 @@
-placeholder
+What we have done this cycle is create our presentation to present our idea and the challenges we have faced while trying to successfully implement our ideas within this project. 
