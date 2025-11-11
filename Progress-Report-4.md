@@ -1,3 +1,3 @@
 This cycle we have finished training our model! Initially we got it to a ~60% success rate, which for a smaller data set is really awesome! We decided to buff up the data set just a bit more to hopefully get it to ~70%, and I think if we can do that we are going to immediately move into testing. So far we're seeing some really nice promise with this project, so here's hoping that we can get it fully functional!
 
-Our training script is located here: https://github.com/wswearingin/capstone_training
+Our training script is located here (permission needed): https://github.com/wswearingin/capstone_training
